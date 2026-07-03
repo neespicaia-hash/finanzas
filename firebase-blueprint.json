@@ -1,0 +1,21 @@
+{
+  "collections": {
+    "movements": {
+      "fields": {
+        "amount": "number",
+        "category": "string",
+        "date": "string",
+        "description": "string",
+        "type": "string",
+        "paymentMethod": "string",
+        "observations": "string",
+        "createdAt": "timestamp"
+      }
+    },
+    "settings": {
+      "fields": {
+        "monthlyBudget": "number"
+      }
+    }
+  }
+}
